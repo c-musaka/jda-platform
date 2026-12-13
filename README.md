@@ -44,54 +44,55 @@ Consultez le fichier CONTRIBUTING.md pour participer.
 
 Connecter les talents • Stimuler l'innovation • Transformer l'Afrique
 
-Technologies Utilisées
-Frontend
+## Technologies utilisées
+
+### Frontend
 - Next.js 15
 - TypeScript
-- CSS Vent arrière
+- Tailwind CSS
 - Shadcn UI
-- Mouvement Framer
-Backend
+- Framer Motion
+### Backend
 - Supabase
 - PostgreSQL
-Déploiement
+## Déploiement
 - Vercel
-Gestion du Projet
+### Gestion du Projet
 - GitHub
 - Problèmes sur GitHub
 - Projets GitHub
-Feuille de route V1
-Page d’accueil
+### Feuille de route V1
+# Page d’accueil
 - Navbar
 - Section des héros
 - Vision & Mission
 - Domaines d’innovation
 - Pied de page
-Authentification
+### Authentification
 - Inscription
 - Connexion
 - Gestion des sessions
-Profils
+### Profils
 - Création du profil
 - Modification du profil
-Talents
+### Talents
 - Annuaire des talents
 - Recherche
-Projets
+### Projets
 - Publication de projets
 - Liste des projets
-Communauté
+## Communauté
 - Publications
 - Commentaires
-Contributeurs Bêta
+## Contributeurs Bêta
 - Insigne
 - Page dédiée
-Comment Contribuer
+## Comment Contribuer
 1. Fork du projet
 2. Créer une branche
 git checkout -b feature/nom-feature
 
 3. Développer la fonctionnalité
 4. Ouvrir une Pull Request
-Contributeurs Bêta
+## Contributeurs Bêta
 Les personnes ayant participé à la création de la première version de JDA seront reconnues sur la plateforme comme Contributeurs Bêta Fondateurs.
