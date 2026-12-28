@@ -1,97 +1,59 @@
-#  JDA – Jeunes Développeurs Africains
+# JDA — Jeunes Développeurs Africains
 
-## La plateforme africaine des talents, de l'innovation et de l'impact
+JDA est une plateforme panafricaine qui rassemble les développeurs, designers,
+entrepreneurs, innovateurs et créateurs afin de construire ensemble des
+solutions utiles et durables.
 
-JDA est une communauté et une plateforme panafricaine qui rassemble les développeurs, designers, entrepreneurs, innovateurs et créateurs africains pour construire ensemble les solutions de demain.
+## Démarrer en local
 
-##  Notre vision
+Prérequis : Node.js 20.9 ou une version plus récente et npm.
 
-Faire de JDA la référence africaine en matière d'innovation, de technologie, de collaboration et de développement des talents.
+```bash
+npm install
+npm run dev
+```
 
-##  Notre mission
+Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-- Connecter les talents africains
-- Transformer les idées en projets
-- Accompagner les innovateurs
-- Développer les compétences numériques
-- Créer un impact durable pour l'Afrique
+## Scripts disponibles
 
-##  Fonctionnalités prévues
+| Commande               | Description                                            |
+| ---------------------- | ------------------------------------------------------ |
+| `npm run dev`          | Démarre le serveur de développement Next.js.           |
+| `npm run build`        | Produit la version de production.                      |
+| `npm run start`        | Sert la version de production après le build.          |
+| `npm run lint`         | Vérifie le code avec ESLint et les règles Next.js.     |
+| `npm run typecheck`    | Vérifie les types TypeScript sans générer de fichiers. |
+| `npm run format`       | Formate les fichiers pris en charge par Prettier.      |
+| `npm run format:check` | Vérifie le formatage sans modifier les fichiers.       |
 
-- Réseau de talents
-- Espace projets
-- Académie JDA
-- Programme Contributeurs Bêta
-- Opportunités et hackathons
-- Communauté collaborative
-- Assistant IA JDA
+## Architecture
 
-##  Contribuer
+```text
+src/
+├── app/          # Routes App Router, layouts et styles globaux
+├── components/   # Composants d’interface partagés
+├── lib/          # Utilitaires et intégrations côté application
+└── types/        # Types TypeScript partagés
+public/           # Images, icônes et autres ressources statiques
+```
 
-Nous accueillons tous les contributeurs :
+Les nouvelles pages et routes API Next.js vont dans `src/app`. Les composants
+réutilisables vont dans `src/components`; les fonctions partagées et les types
+vont respectivement dans `src/lib` et `src/types`. L’alias TypeScript `@/*`
+pointe vers `src/*`.
 
-- Développeurs
-- Designers UI/UX
-- Rédacteurs
-- Community Managers
-- Entrepreneurs
-- Étudiants
-- Passionnés de technologie
+## Technologies
 
-Consultez le fichier CONTRIBUTING.md pour participer.
+- Next.js 15 avec l’App Router et React
+- TypeScript en mode strict
+- Tailwind CSS 3
+- ESLint avec les règles Next.js
+- Prettier avec tri des classes Tailwind
 
-##  JDA
+## Produit
 
-Connecter les talents • Stimuler l'innovation • Transformer l'Afrique
-
-Technologies Utilisées
-Frontend
-- Next.js 15
-- TypeScript
-- CSS Vent arrière
-- Shadcn UI
-- Mouvement Framer
-Backend
-- Supabase
-- PostgreSQL
-Déploiement
-- Vercel
-Gestion du Projet
-- GitHub
-- Problèmes sur GitHub
-- Projets GitHub
-Feuille de route V1
-Page d’accueil
-- Navbar
-- Section des héros
-- Vision & Mission
-- Domaines d’innovation
-- Pied de page
-Authentification
-- Inscription
-- Connexion
-- Gestion des sessions
-Profils
-- Création du profil
-- Modification du profil
-Talents
-- Annuaire des talents
-- Recherche
-Projets
-- Publication de projets
-- Liste des projets
-Communauté
-- Publications
-- Commentaires
-Contributeurs Bêta
-- Insigne
-- Page dédiée
-Comment Contribuer
-1. Fork du projet
-2. Créer une branche
-git checkout -b feature/nom-feature
-
-3. Développer la fonctionnalité
-4. Ouvrir une Pull Request
-Contributeurs Bêta
-Les personnes ayant participé à la création de la première version de JDA seront reconnues sur la plateforme comme Contributeurs Bêta Fondateurs.
+La feuille de route JDA comprend un réseau de talents, un espace projets, une
+académie, des opportunités et hackathons, une communauté collaborative ainsi
+qu’un programme de contributeurs bêta. Consultez [CONTRIBUTING.md](./CONTRIBUTING.md)
+pour participer au projet.
