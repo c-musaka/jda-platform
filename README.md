@@ -15,17 +15,35 @@ npm run dev
 
 Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
+## Supabase
+
+Copiez `.env.example` vers `.env.local`, puis renseignez l’URL du projet et sa
+clé publishable dans ce fichier local. `.env.local` est ignoré par Git. Le
+client partagé est disponible dans `src/lib/supabase/client.ts`.
+
+Vérifiez que le projet Supabase répond avec :
+
+```bash
+npm run check:supabase
+```
+
+Les clés `NEXT_PUBLIC_` sont visibles par le navigateur. Utilisez uniquement la
+clé publishable ici; ne placez jamais une clé `sb_secret_` ou `service_role`
+dans une variable `NEXT_PUBLIC_`. Protégez l’accès aux tables avec les règles
+Row Level Security (RLS).
+
 ## Scripts disponibles
 
-| Commande               | Description                                            |
-| ---------------------- | ------------------------------------------------------ |
-| `npm run dev`          | Démarre le serveur de développement Next.js.           |
-| `npm run build`        | Produit la version de production.                      |
-| `npm run start`        | Sert la version de production après le build.          |
-| `npm run lint`         | Vérifie le code avec ESLint et les règles Next.js.     |
-| `npm run typecheck`    | Vérifie les types TypeScript sans générer de fichiers. |
-| `npm run format`       | Formate les fichiers pris en charge par Prettier.      |
-| `npm run format:check` | Vérifie le formatage sans modifier les fichiers.       |
+| Commande                 | Description                                            |
+| ------------------------ | ------------------------------------------------------ |
+| `npm run dev`            | Démarre le serveur de développement Next.js.           |
+| `npm run build`          | Produit la version de production.                      |
+| `npm run start`          | Sert la version de production après le build.          |
+| `npm run lint`           | Vérifie le code avec ESLint et les règles Next.js.     |
+| `npm run typecheck`      | Vérifie les types TypeScript sans générer de fichiers. |
+| `npm run format`         | Formate les fichiers pris en charge par Prettier.      |
+| `npm run format:check`   | Vérifie le formatage sans modifier les fichiers.       |
+| `npm run check:supabase` | Vérifie la disponibilité du service Auth Supabase.     |
 
 ## Architecture
 
