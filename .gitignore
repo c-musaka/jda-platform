@@ -13,6 +13,7 @@
 # local environment files
 .env*
 !.env.example
+/clé api
 
 # tooling
 /coverage
